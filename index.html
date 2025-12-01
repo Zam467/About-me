@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Zam</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #222;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background: #1b1b1b;
+            border-radius: 12px;
+        }
+        h2 {
+            color: #00bfff;
+        }
+        p {
+            line-height: 1.6;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            background: #222;
+            color: #aaa;
+        }
+        .tab {
+            display: inline-block;
+            background: #00bfff;
+            color: #000;
+            padding: 10px 15px;
+            margin: 5px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .hidden {
+            display: none;
+        }
+            .tab {
+            display: inline-block;
+            background: #00bfff;
+            color: #000;
+            padding: 12px 18px;
+            margin: 5px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            transition: 0.25s ease;
+        }
+        .tab:hover {
+            background: #33d6ff;
+            transform: scale(1.05);
+            box-shadow: 0 0 12px #00bfff;
+        }
+        .tab.active {
+            background: #0088cc;
+            color: #fff;
+            box-shadow: 0 0 14px #0088cc;
+        }
+        .hidden {
+            display: none;
+        }
+        .section {
+            animation: fadeIn 0.4s ease;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        About Zam
+    </header>
+
+    <div class="container">
+        <button class="tab" onclick="show('who')">Who Am I?</button>
+        <button class="tab" onclick="show('what')">What I Do</button>
+        <button class="tab" onclick="show('goals')">My Goals</button>
+        <button class="tab" onclick="show('connect')">Connect With Me</button>
+
+        <div id="who" class="section hidden">
+            <h2>Who Am I?</h2>
+            <p>My name is Zam, and I'm a Roblox game developer. I'm currently working on a game called <strong>"Skull Simulator."</strong> I love building, scripting, and creating fun gameplay ideas for players.</p> building, scripting, and creating fun gameplay ideas for players.</p>
+        </div>
+
+        <div id="what" class="section hidden">
+            <h2>What I Do</h2>
+            <p>I spend most of my time developing Roblox games, learning scripting, and improving my skills. I also run a YouTube channel with viewers mainly from the US and Malaysia.</p>
+        </div>
+
+        <div id="goals" class="section hidden">
+            <h2>My Goals</h2>
+            <p>I want to become successful and keep improving my games. I always try to make every update better than the last.</p>
+        </div>
+
+        <div id="connect" class="section hidden">
+            <h2>Connect With Me</h2>
+            <p>My Roblox username: <strong>hokycraft2</strong></p>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2025 Zam - All Rights Reserved
+    </div>
+
+    <script>
+        function show(id) {
+            document.querySelectorAll('.section').forEach(sec => sec.classList.add('hidden'));
+            document.querySelectorAll('.tab').forEach(btn => btn.classList.remove('active'));
+
+            document.getElementById(id).classList.remove('hidden');
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
